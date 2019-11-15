@@ -1,6 +1,6 @@
 # Installation on Linux
 
-The following instruction were tested on the distribution debian buster, and should work on most apt-based linux distributions.
+The following instructions were tested on the distribution debian buster, and should work on most apt-based linux distributions.
 
 ## Dependencies
 The following packages are needed:
