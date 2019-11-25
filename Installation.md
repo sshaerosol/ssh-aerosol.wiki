@@ -7,7 +7,8 @@ The following packages are needed:
 > sudo apt-get install scons libblitz-dev gfortran gcc g++ swig libnetcdff-dev python-dev python-matplotlib
 
 ## Get the source code
-A clone of the github repository can be obtained through HTTPS or SSH
+A clone of the github repository can be obtained through HTTPS or SSH. If needed, install git on your computer.
+> sudo apt-get install git gitk
 > git clone https://github.com/sshaerosol/ssh-aerosol.git ~/ssh-aerosol
 
 ## Compilation
